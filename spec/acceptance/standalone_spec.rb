@@ -1,6 +1,11 @@
 require 'spec_helper_acceptance'
 
 describe 'standalone' do
+  before(:all) do
+    # OpenVox 9 does not ship openvox-server or openvoxdb packages for Debian 12
+    skip 'OpenVoxDB 9 is not available on Debian 12' if ENV['BEAKER_PUPPET_COLLECTION'] == 'openvox9' && default[:platform].start_with?('debian-12-')
+  end
+
   let(:manage_firewall) { "(getvar('facts.os.family') == 'RedHat' and Integer(getvar('facts.os.release.major')) > 7)" }
   let(:postgres_version) { 'undef' } # default
   let(:puppetdb_master_config_params) {}

@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file.
 Each new release typically also includes the latest modulesync defaults.
 These should not affect the functionality of the module.
 
+## [v9.4.0](https://github.com/voxpupuli/puppet-openvoxdb/tree/v9.4.0) (2026-12-07)
+
+[Full Changelog](https://github.com/voxpupuli/puppet-openvoxdb/compare/v9.3.0...v9.4.0)
+
+**Implemented enhancements:**
+
+- Update requirements to allow OpenVox 9 [\#56](https://github.com/voxpupuli/puppet-openvoxdb/pull/56) ([sebastianrakel](https://github.com/sebastianrakel))
+
 ## [v9.3.0](https://github.com/voxpupuli/puppet-openvoxdb/tree/v9.3.0) (2026-10-20)
 
 [Full Changelog](https://github.com/voxpupuli/puppet-openvoxdb/compare/v9.2.0...v9.3.0)

@@ -4,6 +4,15 @@ All notable changes to this project will be documented in this file.
 Each new release typically also includes the latest modulesync defaults.
 These should not affect the functionality of the module.
 
+## [v9.5.0](https://github.com/voxpupuli/puppet-openvoxdb/tree/v9.5.0) (2026-12-17)
+
+[Full Changelog](https://github.com/voxpupuli/puppet-openvoxdb/compare/v9.4.0...v9.5.0)
+
+**Merged pull requests:**
+
+- Add manage\_dnf\_module parameter to openvoxdb::database::postgresql [\#57](https://github.com/voxpupuli/puppet-openvoxdb/pull/57) ([cocker-cc](https://github.com/cocker-cc))
+- feat: add Ubuntu 26.04 support [\#51](https://github.com/voxpupuli/puppet-openvoxdb/pull/51) ([d1nuc0m](https://github.com/d1nuc0m))
+
 ## [v9.4.0](https://github.com/voxpupuli/puppet-openvoxdb/tree/v9.4.0) (2026-12-07)
 
 [Full Changelog](https://github.com/voxpupuli/puppet-openvoxdb/compare/v9.3.0...v9.4.0)
